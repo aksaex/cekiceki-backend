@@ -1,0 +1,108 @@
+{
+  "trained_at_utc": "2026-12-24T07:57:36.212340+00:00",
+  "version": "url-lgbm-v0.2.0-hostonly",
+  "train_seconds": 2.14,
+  "best_iteration": 224,
+  "num_features": 26,
+  "dataset": {
+    "phish_rows": 5031,
+    "benign_rows": 20124,
+    "train_rows": 17608,
+    "val_rows": 3782,
+    "test_rows": 3765,
+    "max_phish_per_reg_domain": 3,
+    "benign_to_phish_ratio": 4
+  },
+  "test_roc_auc": 0.7325,
+  "test_pr_auc": 0.5646,
+  "test_brier_calibrated": 0.1222,
+  "test_brier_raw": 0.1222,
+  "test_at_0_50": {
+    "threshold": 0.5,
+    "precision": 0.8391,
+    "recall": 0.2916,
+    "f1": 0.4328,
+    "fpr": 0.0139,
+    "tn": 2972,
+    "fp": 42,
+    "fn": 532,
+    "tp": 219
+  },
+  "test_at_selected_fpr3": {
+    "threshold": 0.4,
+    "precision": 0.7568,
+    "recall": 0.3356,
+    "f1": 0.4649,
+    "fpr": 0.0269,
+    "tn": 2933,
+    "fp": 81,
+    "fn": 499,
+    "tp": 252
+  },
+  "latency_cpu_ms": {
+    "mean": 2.92,
+    "p95": 5.252
+  },
+  "top_15_features": [
+    {
+      "feature": "domain_digit_count",
+      "gain": 8323.94
+    },
+    {
+      "feature": "domain_label_len",
+      "gain": 6808.93
+    },
+    {
+      "feature": "domain_entropy",
+      "gain": 4847.34
+    },
+    {
+      "feature": "subdomain_digit_heavy",
+      "gain": 4091.64
+    },
+    {
+      "feature": "domain_vowel_ratio",
+      "gain": 2428.47
+    },
+    {
+      "feature": "domain_digit_ratio",
+      "gain": 2068.38
+    },
+    {
+      "feature": "num_hyphens_host_excess",
+      "gain": 1847.6
+    },
+    {
+      "feature": "domain_hyphen_count",
+      "gain": 1367.55
+    },
+    {
+      "feature": "domain_max_consonant_run",
+      "gain": 1172.94
+    },
+    {
+      "feature": "subdomain_high_entropy",
+      "gain": 1042.44
+    },
+    {
+      "feature": "has_high_lure_in_subdomain",
+      "gain": 798.46
+    },
+    {
+      "feature": "subdomain_depth_ge_3",
+      "gain": 450.16
+    },
+    {
+      "feature": "domain_has_alnum_mix",
+      "gain": 208.65
+    },
+    {
+      "feature": "domain_has_digit_sub",
+      "gain": 0.0
+    },
+    {
+      "feature": "is_ip_literal",
+      "gain": 0.0
+    }
+  ]
+}

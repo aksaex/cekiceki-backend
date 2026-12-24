@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/
+data/threat_feeds/*.db.tmp
+data/threat_feeds/.threat_build_*.db

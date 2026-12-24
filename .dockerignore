@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+.git/
+.pytest_cache/
+data/raw/
+data/processed/
+tests/
+docs/
